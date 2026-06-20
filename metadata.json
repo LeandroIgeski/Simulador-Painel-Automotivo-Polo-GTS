@@ -1,0 +1,6 @@
+{
+  "name": "Painel Automotivo GTS",
+  "description": "Simulador acadêmico de painel veicular digital inspirado no Volkswagen Polo GTS com banco de dados local persistence e assistente AI integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
